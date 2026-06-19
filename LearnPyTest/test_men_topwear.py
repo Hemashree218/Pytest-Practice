@@ -47,4 +47,4 @@ class TestMenTopWear:
 
         time.sleep(3)
 
-        men_page.take_screenshot("tshirt_new.png")
+        men_page.take_screenshot("tshirt_ss.png")
